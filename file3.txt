@@ -1,0 +1,3 @@
+echo "todays date is $(date)"
+echp "number user in server $(wc -1)"
+echo "bye"
