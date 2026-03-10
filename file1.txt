@@ -1,5 +1,0 @@
-a=200
-b=300
-c=a+b/10
-x="navya reddy"
-y="hi how are you"
