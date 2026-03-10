@@ -3,3 +3,4 @@ b=30
 c=a+b
 princ(c)
 x="how r u"
+y="iam fime"
