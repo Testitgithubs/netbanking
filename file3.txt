@@ -1,3 +1,4 @@
 echo "todays date is $(date)"
 echp "number user in server $(wc -1)"
 echo "bye"
+echo "my current dir &user $(pwd) $user"
